@@ -191,3 +191,5 @@ pnpm -r build                           # type-check and build all web apps
 | 8 — Smart Features | AI photo quote (vision), Bangla voice search, Digital Home Profile & reminders, tenant/landlord mode, neighbourhood group deals, seasonal packages, Bangla fuzzy search | done |
 | 9 — Growth & City Partnership | Transparency dashboard & authority feed/CSV export, demand forecasting, churn & win-back, fraud signals, sponsored listings | done |
 | Later | Parts marketplace (providers adding catalog parts to a job bill), instant-service (≤60 min) pilot | planned |
+
+<!-- reindex 2026-12-13T16:24:10Z -->
